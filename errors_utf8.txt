@@ -1,0 +1,19 @@
+﻿src/components/auction/AuctionStatus.tsx(2,41): error TS2307: Cannot find module '../../../types' or its corresponding type declarations.
+src/components/auction/ChatBox.tsx(2,36): error TS2307: Cannot find module '../../../types' or its corresponding type declarations.
+src/components/auction/PlayerCard.tsx(2,24): error TS2307: Cannot find module '../../../types' or its corresponding type declarations.
+src/components/auction/RosterList.tsx(2,24): error TS2307: Cannot find module '../../../types' or its corresponding type declarations.
+src/components/auction/RosterList.tsx(3,33): error TS2307: Cannot find module '../../../utils/constants' or its corresponding type declarations.
+src/components/common/Button.tsx(1,17): error TS1484: 'ButtonHTMLAttributes' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/common/Input.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/components/common/Input.tsx(1,17): error TS1484: 'InputHTMLAttributes' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/common/Modal.tsx(1,17): error TS1484: 'ReactNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/league/LeagueCard.tsx(2,24): error TS2307: Cannot find module '../../../types' or its corresponding type declarations.
+src/components/league/LeagueCard.tsx(3,32): error TS2307: Cannot find module '../../../utils/formatDate' or its corresponding type declarations.
+src/components/league/LeagueCard.tsx(4,20): error TS2307: Cannot find module '../../common/Button' or its corresponding type declarations.
+src/components/league/ParticipantList.tsx(2,29): error TS2307: Cannot find module '../../../types' or its corresponding type declarations.
+src/components/league/ParticipantList.tsx(16,35): error TS6133: 'index' is declared but its value is never read.
+src/hooks/useAuction.ts(4,10): error TS1484: 'RootState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useAuction.ts(14,5): error TS6133: 'clearAuctionState' is declared but its value is never read.
+src/hooks/useAuction.ts(16,22): error TS6133: 'clearMessages' is declared but its value is never read.
+src/hooks/useAuth.ts(2,10): error TS1484: 'RootState' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/hooks/useAuth.ts(2,21): error TS1484: 'AppDispatch' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
